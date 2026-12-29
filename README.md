@@ -65,4 +65,4 @@ Simple-Calculator/
 
 ## 📸 Project Preview
 
-![Simple Calculator Poster](assets/cal
+![Simple Calculator Poster](assets/calculator_poster.png)
