@@ -1,5 +1,11 @@
 # 🧮 Simple Calculator | Python Project
 
+![Simple Calculator Poster](assets/calculator_poster.png)
+
+A beginner-friendly calculator built using Python functions and if-elif statements.
+
+## 🚀 Features
+
 A beginner-friendly calculator built using **Python functions and if-elif statements**. This program performs basic arithmetic operations and provides a simple interactive interface.
 
 ## 🚀 Features
